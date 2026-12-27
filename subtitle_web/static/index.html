@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Subtle — subtitle converter</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <p class="mark">Subtle</p>
+      <h1>Turn a subtitle file into another language.</h1>
+      <p class="lead">Upload an SRT, VTT, or ASS file. Timestamps stay put. You get a new subtitle file back. The movie never leaves your phone.</p>
+    </header>
+
+    <form id="form">
+      <label class="drop" id="drop">
+        <input id="file" type="file" accept=".srt,.vtt,.ass,.ssa,text/plain" />
+        <span id="file-label">Choose a subtitle file</span>
+      </label>
+
+      <div class="row">
+        <label>
+          From
+          <select id="source"></select>
+        </label>
+        <label>
+          To
+          <select id="target"></select>
+        </label>
+      </div>
+
+      <button id="go" type="submit">Convert</button>
+      <p id="status" class="status" role="status"></p>
+      <div class="bar" id="bar" hidden>
+        <div id="bar-fill"></div>
+      </div>
+      <a id="download" class="download" hidden>Download subtitle</a>
+    </form>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
